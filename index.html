@@ -104,7 +104,7 @@ footer{padding-top:32px;border-top:1px solid #E4E4E7;font-size:13px;color:#52525
 <a href="https://www.instagram.com/hfxal_" target="_blank" rel="noopener noreferrer">Instagram: @hfxal_</a>
 </div>
 <div class="actions">
-<a class="btn btn-primary" href="cv.pdf" download="CV-Hafizh-Maulana-Alramzy.pdf">Download PDF</a>
+<a class="btn btn-primary" id="dl-pdf" href="cv.pdf" download="CV-Hafizh-Maulana-Alramzy.pdf">Download PDF</a>
 <!--<a class="btn btn-outline" href="https://wa.me/6200000000000?text=Halo%20kak%20Hafizh%21%20Saya%20tertarik%20dengan%20CV%20kakaknya%20dan%20ingin%20mengetahui%20tentang%20kak%20Hafizh%20lebih%20lanjut..." target="_blank" rel="noopener">Contact me</a>-->
 </div>
 </header>
@@ -255,8 +255,25 @@ footer{padding-top:32px;border-top:1px solid #E4E4E7;font-size:13px;color:#52525
 <p>Available upon request.</p>
 </section>
 
-<footer>Last updated November 2026</footer>
+<footer>Last updated November 2026 · This site uses privacy-friendly analytics (no cookies).</footer>
 </main>
 </div>
+
+<!-- Analytics: GoatCounter (ganti "hafizh" dengan kode situs kamu) -->
+<script data-goatcounter="https://hafizh.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+<!-- Hitung klik tombol Download PDF -->
+<script>
+document.getElementById('dl-pdf').addEventListener('click', function () {
+  if (window.goatcounter && window.goatcounter.count) {
+    window.goatcounter.count({
+      path: 'download-cv-pdf',
+      title: 'Download CV PDF',
+      event: true
+    });
+  }
+});
+</script>
 </body>
 </html>
